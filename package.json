@@ -1,0 +1,33 @@
+{
+  "name": "@pipeworx/mcp-afm-substantial-holdings",
+  "version": "0.1.0",
+  "description": "AFM (Autoriteit Financiële Markten, the Netherlands) register of substantial holdings and gross short positions, 'Register substantiële deelnemingen en bruto shortposities'.",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./tools.json": "./tools.json",
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "mcp-afm-substantial-holdings": "bin/cli.js"
+  },
+  "files": ["bin/", "lib/", "tools.json", "server.json"],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": ["mcp", "mcp-server", "model-context-protocol", "pipeworx", "afm-substantial-holdings"],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pipeworx-io/mcp-afm-substantial-holdings.git"
+  },
+  "mcpName": "io.github.pipeworx-io/afm-substantial-holdings",
+  "pipeworx": {
+    "mode": "gateway",
+    "slug": "afm-substantial-holdings",
+    "gatewaySlug": "afm-substantial-holdings",
+    "sourceHash": "v1-d411bff74e19b400cdc709696105d8007b46d2086b571f42d320bfd42306aeee",
+    "sourceCommit": "6d89755506029d5e3ce1d332787b26c7db18a843"
+  }
+}
